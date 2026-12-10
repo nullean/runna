@@ -13,7 +13,7 @@
     <PackageVersion Include="Proc.Fs" Version="0.22.1" />
     <PackageVersion Include="FSharp.Core" Version="11.0.101" />
     <!-- tests -->
-    <PackageVersion Include="TUnit" Version="1.87.12" />
+    <PackageVersion Include="TUnit" Version="1.90.2" />
     <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
   </ItemGroup>
 </Project>
